@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/init.lua
+-- PURPOSE: Plugin setup sequence
+-- NOTE: Only require plugins after vim.pack.add has made them available.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- Explicit order keeps dependencies predictable. New plugin configs must be listed here.
 require("so.plugins.treesitter")
 require("so.plugins.oil")
@@ -22,3 +27,7 @@ require("so.plugins.nvim-lspconfig")
 require("so.plugins.mason-tool-installer")
 
 require("so.plugins.dap")
+
+-- nvim-lint is separate from Conform; source formatting stays manual.
+-- Only triggers on buffer read/write (not every InsertLeave).
+require("so.linting").setup()

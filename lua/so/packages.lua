@@ -1,3 +1,8 @@
+-- FILE: lua/so/packages.lua
+-- PURPOSE: Native vim.pack plugin list
+-- NOTE: Add plugin GitHub URLs here, not to lazy.nvim. Formatter binaries are separate from Neovim plugins.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 if not vim.pack or type(vim.pack.add) ~= "function" then
   error("This configuration requires Neovim 0.12+ with vim.pack")
 end

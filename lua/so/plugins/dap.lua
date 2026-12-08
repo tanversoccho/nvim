@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/dap.lua
+-- PURPOSE: Plugin configuration
+-- NOTE: This module configures a plugin already installed via native vim.pack.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- One DAP client, built-in REPL/widgets; no DAP UI or completion plugin.
 local dap = require("dap")
 local win = vim.fn.has("win32") == 1

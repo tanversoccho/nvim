@@ -1,3 +1,8 @@
+-- FILE: after/lsp/lua_ls.lua
+-- PURPOSE: LSP server override
+-- NOTE: Merged into this language server's configuration by Neovim.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- Overrides nvim-lspconfig's lua_ls defaults.
 return {
   settings = {

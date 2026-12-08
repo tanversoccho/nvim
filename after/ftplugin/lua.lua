@@ -1,3 +1,8 @@
+-- FILE: after/ftplugin/lua.lua
+-- PURPOSE: Buffer-local filetype settings
+-- NOTE: Editing indentation here does not automatically change an external formatter's syntax rules.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- Applies only to Lua buffers.
 
 -- Filetype-specific settings take precedence over global defaults.

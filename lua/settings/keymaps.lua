@@ -1,3 +1,8 @@
+-- FILE: lua/settings/keymaps.lua
+-- PURPOSE: Global keymaps
+-- NOTE: Use :verbose map <key> to find a mapping if it conflicts with another plugin.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 local map = vim.keymap.set
 
 -- normal keymap

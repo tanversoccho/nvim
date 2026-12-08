@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/so-statusline.lua
+-- PURPOSE: Plugin configuration
+-- NOTE: This module configures a plugin already installed via native vim.pack.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- Layout: | MODE  line:column  filename [+]       diagnostics  type  %  branch  time |
 local config = {
   -- Standard groups supplied by Catppuccin or whichever colorscheme is active.

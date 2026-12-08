@@ -1,3 +1,8 @@
+-- FILE: after/ftplugin/sql.lua
+-- PURPOSE: Buffer-local filetype settings
+-- NOTE: Editing indentation here does not automatically change an external formatter's syntax rules.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 local opt = vim.opt_local
 
 -- Disable legacy SQLComplete/dbext integration

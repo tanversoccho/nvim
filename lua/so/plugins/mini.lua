@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/mini.lua
+-- PURPOSE: Mini.nvim modules
+-- NOTE: Each mini module has separate setup and key mappings.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- ~/.config/nvim/lua/plugins/mini-config.lua
 local bracketed = require("mini.bracketed")
 local surround = require("mini.surround")

@@ -1,3 +1,8 @@
+-- FILE: lua/settings/options.lua
+-- PURPOSE: Global editor defaults
+-- NOTE: after/ftplugin/<filetype>.lua can override indentation per buffer; formatter rules live elsewhere.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 vim.g.have_nerd_font = true

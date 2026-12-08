@@ -1,3 +1,8 @@
+-- FILE: lua/settings/complete.lua
+-- PURPOSE: Neovim native completion
+-- NOTE: Completion uses the built-in popup, buffer/omni sources, and vim.snippet.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 local M = {}
 
 function M.setup()

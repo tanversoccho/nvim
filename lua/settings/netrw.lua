@@ -1,3 +1,8 @@
+-- FILE: lua/settings/netrw.lua
+-- PURPOSE: Built-in Netrw customization
+-- NOTE: This file controls Netrw; other file explorers may have separate mappings.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 vim.opt.hidden = true -- Keep unsaved files in background buffers.
 vim.g.netrw_browse_split = 0
 vim.g.netrw_banner = 0

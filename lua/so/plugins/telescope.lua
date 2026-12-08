@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/telescope.lua
+-- PURPOSE: Telescope pickers and key bindings
+-- NOTE: Fuzzy finder sources can rely on rg and fd on PATH.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 local telescope = require("telescope")
 local builtin = require("telescope.builtin")
 local actions = require("telescope.actions")

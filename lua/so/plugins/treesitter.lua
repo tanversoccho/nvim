@@ -1,3 +1,8 @@
+-- FILE: lua/so/plugins/treesitter.lua
+-- PURPOSE: Tree-sitter parsers and highlighting
+-- NOTE: Parsers are installed separately from native Neovim plugins.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- nvim-treesitter main branch (Neovim 0.12).
 local install_dir = vim.fs.normalize(vim.fn.stdpath("data") .. "/site")
 

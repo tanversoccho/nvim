@@ -1,3 +1,8 @@
+-- FILE: lua/settings/autocmds.lua
+-- PURPOSE: Event-driven Neovim behavior
+-- NOTE: LspAttach mappings only apply after a language server attaches to the buffer.
+-- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
+
 -- NOTE: might change later 
 vim.api.nvim_create_autocmd("TextYankPost", {
   desc = "Highlight when yanking (copying) text",
