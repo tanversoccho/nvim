@@ -11,5 +11,5 @@ require("gitsigns").setup({
     topdelete = { text = "‾" },
     changedelete = { text = "~" },
   },
-}) -- }}}
+})
 vim.keymap.set("n", "<leader>ug", ":Gitsigns toggle_signs<CR>", { noremap = true, silent = true })

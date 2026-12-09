@@ -28,6 +28,3 @@ require("so.plugins.mason-tool-installer")
 
 require("so.plugins.dap")
 
--- nvim-lint is separate from Conform; source formatting stays manual.
--- Only triggers on buffer read/write (not every InsertLeave).
-require("so.linting").setup()
