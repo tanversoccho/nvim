@@ -3,7 +3,7 @@
 -- NOTE: LspAttach mappings only apply after a language server attaches to the buffer.
 -- See CUSTOM_RULES_GUIDE.md for the formatting/linting workflow.
 
--- NOTE: might change later 
+-- NOTE: might change later
 vim.api.nvim_create_autocmd("TextYankPost", {
   desc = "Highlight when yanking (copying) text",
   group = vim.api.nvim_create_augroup("kickstart-highlight-yank", { clear = true }),
@@ -43,7 +43,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
   end,
 })
 
--- NOTE: might change later 
+-- NOTE: might change later
 vim.api.nvim_create_user_command("Cpwd", function()
   local bufpath = vim.api.nvim_buf_get_name(0)
   if bufpath == "" then
